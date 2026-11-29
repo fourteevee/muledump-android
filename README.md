@@ -71,3 +71,9 @@ The `syncMuledumpData` task copies Muledump's data into the APK's assets at buil
 | `ui/TotalsScreen.kt`, `ui/SettingsScreen.kt` | The Totals and Settings tabs |
 | `ui/ViewsScreen.kt` | The Views hub; `StSetsScreen.kt`, `UtCollectionScreen.kt`, `CharactersScreen.kt`, `StorageScreen.kt` are its views |
 | `ui/Items.kt`, `ui/ItemDetail.kt` | Item slots and the item details panel |
+
+## License
+
+Copyright (c) 2026 fourteevee. This project is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0); see [LICENSE](LICENSE).
+
+The game data and sprites built into the APK come from [Muledump](https://github.com/fourteevee/muledump) (BSD 3-Clause) and Realm of the Mad God, and stay under their own terms. Realm of the Mad God is a trademark of its owners; this project is not affiliated with them.
