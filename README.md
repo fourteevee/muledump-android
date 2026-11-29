@@ -74,6 +74,6 @@ The `syncMuledumpData` task copies Muledump's data into the APK's assets at buil
 
 ## License
 
-Copyright (c) 2026 fourteevee. This project is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0); see [LICENSE](LICENSE).
+To the extent possible under law, fourteevee has waived all copyright and related rights to this project under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/); see [LICENSE](LICENSE). Use it for anything, no credit needed.
 
 The game data and sprites built into the APK come from [Muledump](https://github.com/fourteevee/muledump) (BSD 3-Clause) and Realm of the Mad God, and stay under their own terms. Realm of the Mad God is a trademark of its owners; this project is not affiliated with them.
